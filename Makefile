@@ -7,3 +7,6 @@ run:
 
 clean:
 	rm -f manager partition
+
+test:
+	@echo "No automated tests defined"

@@ -1,13 +1,4 @@
-#include <stdio.h>
-#include <unistd.h>
-#include <sys/ipc.h>
-#include <sys/msg.h>
-#include <sys/shm.h>
-#include <string.h>
-#include <signal.h>
-
-#define MSG_KEY 1234
-#define SHM_KEY 5678
+#include "../include/common.h"
 
 struct msg_buffer {
     long msg_type;
